@@ -1,0 +1,9 @@
+{
+  "name": "PeglinEnemyIntents",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/PierreMaraisZA/PeglinEnemyIntents",
+  "description": "Slay the Spire style enemy intents: every enemy shows its next attack, damage, buff, heal or debuff above its head, drawn with Peglin's own orbs, plus the total damage coming at Peglin.",
+  "dependencies": [
+    "BepInEx-BepInExPack_Peglin-5.4.2100"
+  ]
+}
